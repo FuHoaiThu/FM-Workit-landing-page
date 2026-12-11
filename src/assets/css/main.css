@@ -1,0 +1,104 @@
+:root {
+  /* Fonts */
+  --font-fraunces: 'Fraunces', serif;
+  --font-manrope: 'Manrope', sans-serif;
+
+  /* Colors */
+  --cl-green: #44ffa1;
+  --cl-purple-900: #24053e;
+  --cl-purple-500: #584d62;
+  --cl-purple-100: #fcf8ff;
+  --cl-white: #fff;
+
+  /* Spacing */
+  --spacing-3700: 296px;
+  --spacing-2100: 168px;
+  --spacing-1800: 144px;
+  --spacing-1600: 128px;
+  --spacing-1400: 112px;
+  --spacing-1100: 88px;
+  --spacing-1000: 80px;
+  --spacing-800: 64px;
+  --spacing-700: 56px;
+  --spacing-550: 44px;
+  --spacing-500: 40px;
+  --spacing-400: 32px;
+  --spacing-350: 28px;
+  --spacing-250: 20px;
+  --spacing-200: 16px;
+  --spacing-150: 12px;
+  --spacing-100: 8px;
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* Base */
+html {
+  font-family: var(--font-fraunces);
+  font-style: normal;
+}
+
+/* Typography */
+.text-preset-1,
+.text-preset-2,
+.text-preset-3 {
+  font-weight: bold;
+}
+
+.text-preset-1 {
+  font-size: 80px;
+  line-height: 1;
+}
+
+.text-preset-2,
+.text-preset-3 {
+  line-height: 1.2;
+}
+
+.text-preset-2 {
+  font-size: 56px;
+}
+
+.text-preset-3 {
+  font-size: 32px;
+}
+
+.text-preset-4,
+.text-preset-5 {
+  font-family: var(--font-manrope);
+  font-size: 18px;
+}
+
+.text-preset-4 {
+  line-height: 1.8;
+}
+
+.text-preset-5 {
+  line-height: 1.5;
+}
+
+button {
+  font-family: inherit;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.flex {
+  display: flex;
+}
+.justify-space-between {
+  justify-content: space-between;
+}
